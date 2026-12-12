@@ -12,7 +12,7 @@ Gosto de construir fluxos de dados de ponta a ponta: desde a extração de APIs 
 
 - *Python (Pandas, NumPy, OpenPyXL), SQL (PostgreSQL, SQLite, MySQL)*
 - *Power BI, Microsoft Excel (VBA), Streamlit*
-- *Git, APIs integration (Notion API, GraphQL/REST APIs)*
+- *Git, APIs integration (GraphQL/REST APIs)*
 
 ---
 
